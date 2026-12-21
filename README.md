@@ -145,8 +145,8 @@ What's New?
 </table>
 
 <p align="center">
-  <a href="https://github.com/qintalhq/moviet/releases/download/Moviet-V7.0/Moviet.V7.0.apk">
-    <img src="https://img.shields.io/badge/⬇_DOWNLOAD_APK-MOVIET_V7.0-black?style=for-the-badge&labelColor=DC143C" />
+  <a href="https://github.com/qintalhq/moviet/releases/download/Moviet-V11-BETA/Moviet.v11.BETA.apk">
+    <img src="https://img.shields.io/badge/⬇_DOWNLOAD_APK-MOVIET_V11.0-black?style=for-the-badge&labelColor=DC143C" />
   </a>
 </p>
 
