@@ -4,7 +4,7 @@ Premium Entertainment Experience
 
 Modern • Fast • Ad-Free • Multi-Language
 
-![Version](https://img.shields.io/badge/Version-V7.0-DC143C?style=for-the-badge)
+![Version](https://img.shields.io/badge/Version-V11.0-DC143C?style=for-the-badge)
 ![Android](https://img.shields.io/badge/Android-000000?style=for-the-badge&logo=android)
 ![Movies](https://img.shields.io/badge/Movies-DC143C?style=for-the-badge&logo=tmdb)
 ![TV Shows](https://img.shields.io/badge/TV_Shows-000000?style=for-the-badge)
