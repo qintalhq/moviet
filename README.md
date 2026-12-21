@@ -109,7 +109,7 @@ Why Moviet?
 
 ---
 
-What's New In V7.0?
+What's New?
 
 - Complete UI Refinement
 - Improved Navigation
