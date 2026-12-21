@@ -1,4 +1,4 @@
-<div align="center">MOVIET V7.0
+<div align="center">MOVIET
 
 Premium Entertainment Experience
 
@@ -18,7 +18,7 @@ Modern • Fast • Ad-Free • Multi-Language
 
 About Moviet
 
-Moviet V7.0 is a modern entertainment platform designed to provide a seamless streaming experience with a clean interface, powerful playback options, and an extensive content library.
+Moviet is a modern entertainment platform designed to provide a seamless streaming experience with a clean interface, powerful playback options, and an extensive content library.
 
 Whether you're looking for the latest releases, timeless classics, critically acclaimed cinema, TV shows, or live sports, Moviet delivers everything in one place with speed, simplicity, and reliability.
 
@@ -154,6 +154,6 @@ What's New In V7.0?
 
 <div align="center">Experience Entertainment Without Limits
 
-MOVIET V7.0
+MOVIET
 
 </div>
