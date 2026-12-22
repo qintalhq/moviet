@@ -157,3 +157,9 @@ What's New?
 MOVIET
 
 </div>
+
+---
+
+## Privacy Policy
+
+[Read the Moviet Privacy Policy](https://qintalhq.github.io/moviet/privacy-policy.html)
